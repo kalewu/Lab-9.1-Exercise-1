@@ -1,1 +1,2 @@
 This is file 2
+A second line for file 2
